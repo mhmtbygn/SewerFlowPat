@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# outputs and paper material are never committed
+results/
+archived/
+figures/
+figures_omega/
+manuscript_source/
+VERIFIER_RESULTS.json
+*.docx
+*.png
+*.pdf
+*.pkl

@@ -1,0 +1,16 @@
+source,site,source_description
+bf_f02_555_mesikerstr,555_mesikerstr,Radar flow measurementsystem (Flodar with FL902). Neighbouring sensor: bt_dl946_555_mesikerstr
+bf_f03_11e_russikerstr,11e_russikerstr,Radar flow measurement system (Flodar with FL902). Neighbouring sensor: bf_f06_11e_russikerstr (correlation wedge sensor installed downstream) 
+bf_f04_23_bahnhofstr,23_bahnhofstr,"Flow sensor (X-correlation wedge sensor) at the main collector. Neighbouring sensor: Partially installed in parallel to bf_f07_23_bahnhofstr. Later, the same sensor got shifted to manhole 22a (bf_f10_22a_bahnhofstr)"
+bf_f06_11e_russikerstr,11e_russikerstr,Flow sensor (X-correlation wedge sensor) at the main collector that got uninstalled after deviation from bf_f03_11e_russikerstr. Before the sensor bf_f09_11e_russikerstr was installed. 
+bf_f07_23_bahnhofstr,23_bahnhofstr,Radar flow measurement (Sommer SQ-3) in the main collector. X-correlation wedge sensor was partly installed in parallel (bf_f04_23_bahnhofstr)
+bf_f08_166_luppmenweg,166_luppmenweg,"Flow sensor (X-Corrrelation) in the main collector, app., 1 km upstream of the WWTP inflow. "
+bf_f09_11e_russikerstr,11e_russikerstr,Flow sensor (correlation wedge) at the main collector. It got uninstalled after malfunctioning. The flow monitor was replaced by bf_f06_11e_russikerstr. Neighbouring sensors: flow measurement (radar) upstream ->  bf_f03_11e_russikerstr
+bf_f10_22a_bahnhofstr,22a_bahnhofstr,Discharge test site to test a small correlation wedge sensor. Radar measurement system bf_f11_7_Kempttalstr was operated in parallel for benchmarking
+bf_f12_47a_zurcherstr,47a_zurcherstr,"Radar flow measurement (Sommer SQ-3) in a secondary, contributing collector. Neighbouring sensors: DTS -> bt_dl934_47a_zurcherstr"
+bf_plsRKBU1101_rub128basin_usterstr,rub128basin_usterstr,"US in-sewer level measurement in the main collector positioned directly at the Venturi 138a. Sensor sits next to the water level sensor bl_ceb60_138a_venturi. A static, circular pipe throttle limits the carry-on flow upstream of the Venturi structure. Yet further upstream there is the inflow into the retention tank of the CSO structure Rub128_Usterstr."
+bl_ceb60_138a_venturi,138a_venturi,"US in-sewer level measurement in the main collector positioned directly at the Venturi 138a. Sensor sits next to the water level sensor operated by the utility, whereas the level signal is directly converted into the flow signal bf_plsRKBU1101_rub128basin_usterstr. A static, circular pipe throttle limits the carry-on flow upstream of the Venturi structure. Yet further upstream there is the inflow into the retention tank of the CSO structure Rub128_Usterstr."
+bn_r02_school_chatzenrainstr,school_chatzenrainstr,Ott Pluvio 2L rain gauge operated with NetDL500 Logger and solar panel. Station fenced off.
+bn_r03_rub_morg,rub_morg,Ott Pluvio 2L rain gauge operated with NetDL500 Logger and AC electricity. Station fenced off.
+bn_r04_airport_speck,airport_speck,Ott Pluvio 2L rain gauge operated with NetDL500 Logger and solar panel besides the airport.
+bn_r05_schutzenhaus_burgweg,schutzenhaus_burgweg,Ott Pluvio 2L rain gauge operated with NetDL500 Logger and solar panel.

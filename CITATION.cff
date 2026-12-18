@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository."
+repository-code: "https://github.com/mhmtbygn/SewerFlowPat"
+title: "SewerFlowPat-Ω XAI: physics-anchored soft sensor for velocity and discharge in partially filled sewers"
+type: software
+license: MIT
+authors:
+  - family-names: Dogan
+    given-names: Sengul
+    affiliation: "Department of Digital Forensics Engineering, Faculty of Technology, Fırat University, Elazığ, Türkiye"
+  - family-names: Yegin
+    given-names: Mustafa
+    affiliation: "Department of Environmental Engineering, Faculty of Engineering, Fırat University, Elazığ, Türkiye"
+  - family-names: Canakci Durmus
+    given-names: Neslihan
+    affiliation: "Department of Environmental Engineering, Faculty of Engineering, Fırat University, Elazığ, Türkiye"
+  - family-names: Durmus
+    given-names: Barbaros
+    affiliation: "Department of Environmental Engineering, Faculty of Engineering, Fırat University, Elazığ, Türkiye"
+  - family-names: Hanay
+    given-names: Ozge
+    affiliation: "Department of Environmental Engineering, Faculty of Engineering, Fırat University, Elazığ, Türkiye"
+  - family-names: Baygin
+    given-names: Mehmet
+    orcid: "https://orcid.org/0000-0001-6449-8950"
+    affiliation: "Department of Computer Engineering, Faculty of Engineering and Architecture, Erzurum Technical University, Erzurum, Türkiye"
+  - family-names: Tuncer
+    given-names: Turker
+    email: turkertuncer@firat.edu.tr
+    orcid: "https://orcid.org/0000-0002-5126-6445"
+    affiliation: "Department of Digital Forensics Engineering, Faculty of Technology, Fırat University, Elazığ, Türkiye"
+keywords:
+  - sewer flow monitoring
+  - soft sensor
+  - physics-anchored machine learning
+  - explainable artificial intelligence
+  - conformal prediction

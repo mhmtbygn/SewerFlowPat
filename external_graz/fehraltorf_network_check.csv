@@ -1,0 +1,13 @@
+record_type,id,upstream_or_gauge,downstream_or_outlet,value,unit
+catchment_area,B0120RT,rain_gauge,22a,0.16355,ha
+catchment_area,B0125RT,rain_gauge,22a,0.18757,ha
+catchment_area,B0126RT,rain_gauge,22a,0,ha
+catchment_area,B0130RT,rain_gauge,22a,0.1744,ha
+catchment_area,B0135RT,rain_gauge,23,0.57269,ha
+catchment_area,B0215RT,rain_gauge,22a,0.12965,ha
+catchment_area,B0225RT,rain_gauge,23,0.19073,ha
+catchment_area,B0226RT,rain_gauge,23,0,ha
+catchment_area,B0227RT,rain_gauge,23,0,ha
+conduit_length,L120-L126,22a,23,64.217,m
+adjacent_section,138a-138.2,CIRCULAR,,0.4,m
+adjacent_section,HAL157,CIRCULAR,,0.4,m

@@ -1,0 +1,25 @@
+# Exact versions of the environment that produced the stored results (Python 3.13.18, Linux x86-64, 2 CPU cores).
+# Install with: python -m pip install -r requirements-lock.txt
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+matplotlib==3.11.2
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+pyparsing==3.1.1
+packaging==26.3
+pillow==13.0.0.post1
+python-dateutil==2.9.0.post0
+six==1.17.0
+PyYAML==6.0.3
+python-docx==1.2.0
+lxml==6.1.3
+typing_extensions==4.16.0
+# SWMM experiments; version as used for the SWMM results
+swmm-toolkit==0.17.0
+# optional, only to refit the two archived neural baselines: torch (CPU build)

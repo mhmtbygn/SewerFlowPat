@@ -1,0 +1,6 @@
+input: data_raw   # folder holding the Dübendorf and Graz Zenodo archives
+seed: 2026
+step_minutes: {E: 1, G: 3}
+cuts:
+  E: ['2019-05-01','2019-05-10','2019-05-17']
+  G: ['2010-03-01','2010-09-01','2011-01-01']
